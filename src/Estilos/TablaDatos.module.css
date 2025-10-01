@@ -1,0 +1,128 @@
+/* Contenedor principal */
+.container {
+  width: 100%;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+/* Contenedor del encabezado */
+.headerContainer {
+  text-align: center;
+}
+
+/* Encabezado */
+.header {
+  padding: 0 50px;
+  margin: 0 0 20px 0;
+  font-size: 28px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #333;
+  padding-bottom: 5px;
+  border-bottom: 2px solid #007bff;
+  display: inline-block;
+}
+
+/* Contenedor de filtros */
+.filterContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+/* Los filtros */
+.filters {
+  display: flex;
+  width: 100%;
+  gap: 10px;
+}
+
+/* Los inputs de filtro */
+.filters .input {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ddd;
+  flex-grow: 1;
+  max-width: 160px;
+  letter-spacing: 1px;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+}
+
+/* Si hay un solo filtro, ocupará el espacio disponible */
+.filters.singleFilter .input {
+  flex-grow: 2;
+  min-width: 200px;
+  max-width: 100%;
+}
+
+/* Botón de agregar */
+.addButton {
+  padding: 10px 15px;
+  background-color: #22923c;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  letter-spacing: 1px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+  font-size: 14px;
+}
+
+.addButton:hover {
+  background-color: #1c6b2d ;
+}
+
+/* Botón de acción general */
+.actionButton {
+  padding: 5px 10px;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.3);
+}
+
+/* Botón celeste */
+.buttonSkyblue {
+  background-color: #007bff;
+  letter-spacing: 1px;
+}
+
+.buttonSkyblue:hover {
+  background-color: #0056b3;
+}
+
+/* Botón verde */
+.buttonGreen {
+  background-color: #22923c;
+  letter-spacing: 1px;
+}
+
+.buttonGreen:hover {
+  background-color: #1c6b2d ;
+}
+
+/* Botón amarillo */
+.buttonYellow {
+  background-color: #f39c12;
+  letter-spacing: 1px;
+}
+
+.buttonYellow:hover {
+  background-color: #b86a00 ;
+}
+
+/* Contenedor de la tabla */
+.tableContainer {
+  flex: 1; /* Permite que el contenedor se expanda para llenar el espacio disponible */
+  max-height: none; /* Evita que se fije una altura máxima */
+  height: auto; /* La altura se ajustará automáticamente según el contenido */
+  overflow: hidden; /* Evita el scroll si no es necesario */
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}

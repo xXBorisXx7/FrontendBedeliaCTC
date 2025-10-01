@@ -1,0 +1,58 @@
+.card {
+  width: 450px;
+  background-color: white;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: fixed; /* Fijamos la posición para que esté arriba de los demás elementos */
+  top: 40%; /* Centrado vertical */
+  left: 50%; /* Centrado horizontal */
+  transform: translate(-50%, -50%); /* Ajuste para centrar exactamente */
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  z-index: 10; /* Asegura que la tarjeta esté encima de otros elementos */
+  height: auto; /* Ajusta la altura automáticamente al contenido */
+}
+
+.description {
+  white-space: pre-line; /* Importante para hacer saltos de linea con \n */
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+  font-family: Arial, sans-serif;
+  font-size: 19px;
+  margin: 10px; /* Eliminar margen extra */
+  max-height: 200px; /* Establecer una altura máxima */
+  overflow-y: auto; /* Permitir el desplazamiento vertical si el contenido excede */
+  width: 100%; /* Asegura que ocupe todo el ancho disponible */
+}
+
+.buttonContainer {
+  display: flex;
+  justify-content: center; /* Centrar los botones */
+  gap: 10px; /* Espacio entre botones */
+  margin-top: 10px; /* Separar los botones de la descripción */
+}
+
+.acceptButton {
+  padding: 10px 20px;
+  background-color: #007bff;
+  transition-duration: .2s;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  border-radius: 10px;
+  transition: all .6s ease;
+  font-family: Arial, sans-serif;
+  font-size: 15px;
+}
+
+.acceptButton:hover {
+  background-color: #0056b3;
+  transition-duration: .2s;
+}

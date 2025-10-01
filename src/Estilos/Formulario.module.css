@@ -1,0 +1,112 @@
+/* Contenedor del formulario */
+.formContainer {
+  max-width: 500px; /* Ancho máximo */
+  min-width: 320px; /* Ancho mínimo para evitar que se vea demasiado estrecho */
+  width: 100%;
+  margin: auto; /* Espacio superior, centrado horizontal y sin margen inferior */
+  padding: 30px; /* Espaciado interno */
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+  height: auto; /* Ajusta la altura dinámica al contenido */
+  display: flex;
+  flex-direction: column; /* Alinea los elementos internos en columna */
+  box-sizing: border-box;
+  position: relative;
+  transform: none;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Version centrada para el login */
+.formContainerCentrado {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Título del formulario */
+.title {
+  text-align: center;
+  color: #333;
+  margin: 10px 0 20px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Grupos de formulario */
+.fieldGroup {
+  margin-bottom: 15px; /* Espacio entre los grupos */
+}
+
+/* Etiquetas */
+.label {
+  display: block; /* Hace que la etiqueta ocupe el 100% del ancho */
+  margin-bottom: 5px; /* Espacio entre la etiqueta y el input */
+  font-weight: bold;
+  color: #555;
+}
+
+/* Campos de entrada */
+.input {
+  width: 100%; /* Asegura que el input ocupe el ancho completo del contenedor */
+  padding: 10px; /* Padding interno para los inputs */
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: border-color 0.3s;
+  letter-spacing: 1px;
+  box-sizing: border-box; /* Evita que el padding sume al tamaño total */
+}
+
+/* Efecto de enfoque en los inputs */
+.input:focus {
+  border-color: #007bff;
+}
+
+.buttonContainer {
+  display: flex; /* Usa flexbox para que los botones estén en fila */
+  gap: 10px; /* Espacio entre los botones */
+  margin-top: auto; /* Asegura que los botones se coloquen al final del contenedor si el contenido es pequeño */
+}
+
+/* Botón */
+.button {
+  width: 100%; /* Mantener el botón al 100% del contenedor */
+  padding: 12px;
+  font-size: 16px;
+  color: white;
+  background-color: #007bff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  flex: 1;
+  letter-spacing: 1px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Estilo para hover cuando el botón NO está deshabilitado */
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* Estilo cuando el botón está deshabilitado */
+.button:disabled {
+  background-color: #c6c6c6; /* Cambiar a un color gris claro */
+  cursor: not-allowed; /* Cambia el cursor a uno que indica que está deshabilitado */
+  pointer-events: none; /* Asegura que no se puede hacer hover ni clic */
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Botón verde */
+.buttonGreen {
+  background-color: #22923c;
+  letter-spacing: 1px;
+}
+
+.buttonGreen:hover {
+  background-color: #1c6b2d;
+}

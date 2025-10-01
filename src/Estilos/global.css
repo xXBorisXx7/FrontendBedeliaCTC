@@ -1,0 +1,23 @@
+/* Establecer fuente Arial por defecto */
+* {
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Eliminar los márgenes y paddings en todo el documento */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh; /* La altura de la ventana */
+  /* overflow: hidden; /* Eliminar el scroll global */
+  background-color: #f0f0f0;
+}
+
+/* Asegurarse de que el contenido no ocupe más que la ventana */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* La altura mínima será igual a la altura de la ventana */
+  letter-spacing: 1px;
+}

@@ -1,0 +1,33 @@
+/* Contenedor principal */
+.container {
+  display: flex;
+  min-height: 100vh; /* Usar min-height en lugar de height */
+  justify-content: center;
+  align-items: flex-start; /* Alinea el contenido al principio para que no se recorte */
+  margin: 0;
+}
+
+/* Contenido dentro del contenedor */
+.content {
+  width: 100%; /* Asegura que el contenido ocupe todo el ancho del contenedor */
+  height: 100%;
+  padding: 20px; /* Mantener el padding */
+  box-sizing: border-box; /* Incluye el padding en el cálculo de tamaño */
+}
+
+.textoDeFondo {
+  font-weight: bold;             /* Negrita */
+  font-size: 5rem;               /* Tamaño grande */
+  color: rgba(0, 0, 0, 0.5);     /* Color negro con transparencia */
+  
+  /* Centrado absoluto con position fixed */
+  position: fixed;               
+  top: 35%;                      /* Centra verticalmente */
+  left: 50%;                     /* Centra horizontalmente */
+  transform: translate(-50%, -50%); /* Ajusta el centro exacto */
+  
+  /* Evitar que el mensaje ocupe espacio y afectar otros elementos */
+  z-index: 9999;                 /* Asegura que esté por encima de otros elementos */
+  pointer-events: none;          /* Evita que el mensaje bloquee interacciones */
+  text-align: center;            /* Alinea el texto al centro */
+}

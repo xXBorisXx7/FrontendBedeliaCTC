@@ -1,0 +1,22 @@
+.stickyBar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #333;
+  color: #fff;
+  padding: 0 30px 0 70px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5); /* Sombra para darle relieve */
+  margin-bottom: 0px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
